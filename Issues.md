@@ -1,6 +1,3 @@
-Welcome to the Mediaviz wiki!
-
-Key problems and decisions : 
 
 # Visualization
 
